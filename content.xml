@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260525221024M2N90Q</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605252210245FQ95K</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Paz en color. Descubriendo a Picasso.  -SdA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Collage del Guernica</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Marta Gómez Santillana</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value> Esta Situación de Aprendizaje desarrolla, a través de la figura y obra de Picasso, distintas actividades  y sesiones organizadas para trabajar las distintas áreas (Lengua, Matemáticas, Conocimiento del Medio y Plástica) y, de manera transversal, conmemorar el Día de la Paz. Va dirigido a un alumnado de 2º de Primaria.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779738185081</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>1a8f2e60-e224-4c9d-9c66-98be0da789a0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>1a8f2e60-e224-4c9d-9c66-98be0da789a0</odePageId>
+      <odeBlockId>block-1779731656777-bklcgwt6e</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>1a8f2e60-e224-4c9d-9c66-98be0da789a0</odePageId>
+          <odeBlockId>block-1779731656777-bklcgwt6e</odeBlockId>
+          <odeIdeviceId>idevice-1779731656769-200ob25y1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta  Situación de Aprendizaje está diseñada para el 2º nivel de Primaria, en ella vamos a trabajar la figura de Picasso. Conoceremos su vida, sus obras más importantes, las recrearemos en el aula y todo ello de una manera lúdica y manipulativa, partiendo de vuestros intereses e intentando que seais protagonistas de vuestro aprendizaje. Nos va a servir, tambiéna para trabajar el Día de La Paz (30 Enero). </p>
+<p>A continuación os enseño un esquema donde se resume lo que vamos a trabajar:</p>
+<p><a href="https://canva.link/vz1wujgcz1feg4r" title="">https://canva.link/vz1wujgcz1feg4r</a><a href="https://www.canva.com/design/DAHEylegJfA/Ceqro6HdWVYY7HaAJIgc3w/edit?utm_content=DAHEylegJfA&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" title=""></a></p>
+<p>Espero que os guste y aprendamos mucho.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779731656769-200ob25y1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta  Situación de Aprendizaje está diseñada para el 2º nivel de Primaria, en ella vamos a trabajar la figura de Picasso. Conoceremos su vida, sus obras más importantes, las recrearemos en el aula y todo ello de una manera lúdica y manipulativa, partiendo de vuestros intereses e intentando que seais protagonistas de vuestro aprendizaje. Nos va a servir, tambiéna para trabajar el Día de La Paz (30 Enero). </p>\n<p>A continuación os enseño un esquema donde se resume lo que vamos a trabajar:</p>\n<p><a href=\"https://canva.link/vz1wujgcz1feg4r\" title=\"\">https://canva.link/vz1wujgcz1feg4r</a><a href=\"https://www.canva.com/design/DAHEylegJfA/Ceqro6HdWVYY7HaAJIgc3w/edit?utm_content=DAHEylegJfA&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton\" title=\"\"></a></p>\n<p>Espero que os guste y aprendamos mucho.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779732526617-ti91hqgvq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sesiones/tareas</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones/tareas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779732526617-ti91hqgvq</odePageId>
+      <odeBlockId>block-1779732530796-6ebaccrdd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779732526617-ti91hqgvq</odePageId>
+          <odeBlockId>block-1779732530796-6ebaccrdd</odeBlockId>
+          <odeIdeviceId>idevice-1779732530793-kf7wuautd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación os detallo con un mapa mental, la organización y secuenciación de las distintas sesiones y actividades.</p>
+<p><a href="https://canva.link/pmewmwrutrt3jog" title="">https://canva.link/pmewmwrutrt3jog</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779732530793-kf7wuautd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación os detallo con un mapa mental, la organización y secuenciación de las distintas sesiones y actividades.</p>\n<p><a href=\"https://canva.link/pmewmwrutrt3jog\" title=\"\">https://canva.link/pmewmwrutrt3jog</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779734171718-7ydqt6zla</odePageId>
+  <odeParentPageId>page-1779732526617-ti91hqgvq</odeParentPageId>
+  <pageName>Tarea final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779734171718-7ydqt6zla</odePageId>
+      <odeBlockId>block-1779734178474-amt54tf5s</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779734171718-7ydqt6zla</odePageId>
+          <odeBlockId>block-1779734178474-amt54tf5s</odeBlockId>
+          <odeIdeviceId>idevice-1779734178471-84yqa67l1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La tarea final será la realización de un Collage del Guernica, donde para su realización utilizaremos como herramienta digital Goocle Drawgins. Se usarán distintas imágenes y figuras geométricas.</p>
+<p>Adjunto la plantilla que he preparado para su realización.</p>
+<p><a href="https://docs.google.com/drawings/d/14NCOxn3F3aFan6hdlK3ewQlrFpn6pJEF5ML6R9Sm8Go/edit?usp=sharing" title="">https://docs.google.com/drawings/d/14NCOxn3F3aFan6hdlK3ewQlrFpn6pJEF5ML6R9Sm8Go/edit?usp=sharing</a></p>
+<p>A continuación adjunto una infografía donde encontrareis indicaciones fundamentales sobre protección de datos personales y garantías de derechos digitales para nuestro trabajo.</p>
+<p><a href="https://canva.link/6jtgi8j59rrs0mu" title="">https://canva.link/6jtgi8j59rrs0mu</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779734178471-84yqa67l1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La tarea final será la realización de un Collage del Guernica, donde para su realización utilizaremos como herramienta digital Goocle Drawgins. Se usarán distintas imágenes y figuras geométricas.</p>\n<p>Adjunto la plantilla que he preparado para su realización.</p>\n<p><a href=\"https://docs.google.com/drawings/d/14NCOxn3F3aFan6hdlK3ewQlrFpn6pJEF5ML6R9Sm8Go/edit?usp=sharing\" title=\"\">https://docs.google.com/drawings/d/14NCOxn3F3aFan6hdlK3ewQlrFpn6pJEF5ML6R9Sm8Go/edit?usp=sharing</a></p>\n<p>A continuación adjunto una infografía donde encontrareis indicaciones fundamentales sobre protección de datos personales y garantías de derechos digitales para nuestro trabajo.</p>\n<p><a href=\"https://canva.link/6jtgi8j59rrs0mu\" title=\"\">https://canva.link/6jtgi8j59rrs0mu</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779734821649-1nm5pf3ez</odePageId>
+  <odeParentPageId>page-1779732526617-ti91hqgvq</odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779734821649-1nm5pf3ez</odePageId>
+      <odeBlockId>block-1779734824346-hifsfo7rq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779734821649-1nm5pf3ez</odePageId>
+          <odeBlockId>block-1779734824346-hifsfo7rq</odeBlockId>
+          <odeIdeviceId>idevice-1779734824343-yqdm6dvr3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la curación de contenidos, he utilizado dos herramientas.</p>
+<p>Por un lado, os adjunto el enlace  de Padlets, donde he organizado los recursos que utilizaré con el alumnado.</p>
+<p><a href="https://padlet.com/mgomsan044/recursos-para-el-proyecto-paz-en-color-descubriendo-a-picass-a1evytl23ppjgcez" title="">https://padlet.com/mgomsan044/recursos-para-el-proyecto-paz-en-color-descubriendo-a-picass-a1evytl23ppjgcez</a></p>
+<p>Y por otro lado, adjunto el Genially, en el que he recopilado y organizado las herramientas digitales que uso normalmente en mi práctica docente.</p>
+<p><a href="https://view.genially.com/6a142d2d6db11264edad3ca9" title="">https://view.genially.com/6a142d2d6db11264edad3ca9</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779734824343-yqdm6dvr3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la curación de contenidos, he utilizado dos herramientas.</p>\n<p>Por un lado, os adjunto el enlace  de Padlets, donde he organizado los recursos que utilizaré con el alumnado.</p>\n<p><a href=\"https://padlet.com/mgomsan044/recursos-para-el-proyecto-paz-en-color-descubriendo-a-picass-a1evytl23ppjgcez\" title=\"\">https://padlet.com/mgomsan044/recursos-para-el-proyecto-paz-en-color-descubriendo-a-picass-a1evytl23ppjgcez</a></p>\n<p>Y por otro lado, adjunto el Genially, en el que he recopilado y organizado las herramientas digitales que uso normalmente en mi práctica docente.</p>\n<p><a href=\"https://view.genially.com/6a142d2d6db11264edad3ca9\" title=\"\">https://view.genially.com/6a142d2d6db11264edad3ca9</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779735410550-39fmxqnze</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779735410550-39fmxqnze</odePageId>
+      <odeBlockId>block-1779735675864-o2oooqao2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779735410550-39fmxqnze</odePageId>
+          <odeBlockId>block-1779735675864-o2oooqao2</odeBlockId>
+          <odeIdeviceId>idevice-1779735675861-6rpbhzq3c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el enlace que adjunto a continuación, se encuentran las distintas actividades que vamos a realizar en esta Situación de Aprendizaje, asociadas a los criterios de evaluación.</p>
+<p><a href="https://drive.google.com/file/d/19FzXqRTR0dWvDgRWB8oHkFZdJFB7EqVf/view?usp=sharing" title="">https://drive.google.com/file/d/19FzXqRTR0dWvDgRWB8oHkFZdJFB7EqVf/view?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779735675861-6rpbhzq3c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el enlace que adjunto a continuación, se encuentran las distintas actividades que vamos a realizar en esta Situación de Aprendizaje, asociadas a los criterios de evaluación.</p>\n<p><a href=\"https://drive.google.com/file/d/19FzXqRTR0dWvDgRWB8oHkFZdJFB7EqVf/view?usp=sharing\" title=\"\">https://drive.google.com/file/d/19FzXqRTR0dWvDgRWB8oHkFZdJFB7EqVf/view?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779736024737-23f08ihdx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779736024737-23f08ihdx</odePageId>
+      <odeBlockId>block-1779736027549-pn4p9onpu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779736024737-23f08ihdx</odePageId>
+          <odeBlockId>block-1779736027549-pn4p9onpu</odeBlockId>
+          <odeIdeviceId>idevice-1779736027543-dcmsx1geg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación les adjunto un enlace ,donde se pueden observar dos tipos de intrumentos de evaluación, que se utilizarán en el desarrollo de esta Situación de aprendizaje.</p>
+<p>Aquí una diana de autoevaluación:</p>
+<p><a href="https://www.canva.com/design/DAHKnRdutq0/q7MhNI5J0yXaQ_p-V6UPAQ/view?utm_content=DAHKnRdutq0&amp;utm_campaign=designshare&amp;utm_medium=link&amp;utm_source=viewer" title="">https://www.canva.com/design/DAHKnRdutq0/q7MhNI5J0yXaQ_p-V6UPAQ/view?utm_content=DAHKnRdutq0&amp;utm_campaign=designshare&amp;utm_medium=link&amp;utm_source=viewer</a></p>
+<p>Y dos rúbricas.</p>
+<p><a href="https://drive.google.com/file/d/1ifN03guvOtGBAusNwRKXSmoIS9PmGhBb/view?usp=sharing" title="">https://drive.google.com/file/d/1ifN03guvOtGBAusNwRKXSmoIS9PmGhBb/view?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779736027543-dcmsx1geg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación les adjunto un enlace ,donde se pueden observar dos tipos de intrumentos de evaluación, que se utilizarán en el desarrollo de esta Situación de aprendizaje.</p>\n<p>Aquí una diana de autoevaluación:</p>\n<p><a href=\"https://www.canva.com/design/DAHKnRdutq0/q7MhNI5J0yXaQ_p-V6UPAQ/view?utm_content=DAHKnRdutq0&amp;utm_campaign=designshare&amp;utm_medium=link&amp;utm_source=viewer\" title=\"\">https://www.canva.com/design/DAHKnRdutq0/q7MhNI5J0yXaQ_p-V6UPAQ/view?utm_content=DAHKnRdutq0&amp;utm_campaign=designshare&amp;utm_medium=link&amp;utm_source=viewer</a></p>\n<p>Y dos rúbricas.</p>\n<p><a href=\"https://drive.google.com/file/d/1ifN03guvOtGBAusNwRKXSmoIS9PmGhBb/view?usp=sharing\" title=\"\">https://drive.google.com/file/d/1ifN03guvOtGBAusNwRKXSmoIS9PmGhBb/view?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779737302234-j29lbm4m8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779737302234-j29lbm4m8</odePageId>
+      <odeBlockId>block-1779738389014-f999sz2l4</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779737302234-j29lbm4m8</odePageId>
+          <odeBlockId>block-1779738389014-f999sz2l4</odeBlockId>
+          <odeIdeviceId>idevice-1779738389012-dh5lkbb6p</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Paz en color. Descubriendo a Picasso.  -SdA</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description"> Esta Situación de Aprendizaje desarrolla, a través de la figura y obra de Picasso, distintas actividades  y sesiones organizadas para trabajar las distintas áreas (Lengua, Matemáticas, Conocimiento del Medio y Plástica) y, de manera transversal, conmemorar el Día de la Paz. Va dirigido a un alumnado de 2º de Primaria.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Marta Gómez Santillana</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
